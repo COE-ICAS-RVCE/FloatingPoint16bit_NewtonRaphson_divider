@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Vikas, Shreekara, SreeHarsha, Girish, Kartik, Tharun
+ * Copyright (c) 2026 Vikas, SreeHarsha, Girish, Kartik, Tharun
  * SPDX-License-Identifier: Apache-2.0
  */
 /*

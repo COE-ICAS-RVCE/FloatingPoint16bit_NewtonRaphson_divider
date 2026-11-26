@@ -128,3 +128,9 @@ The same divisions in the other rounding modes (Q for modes 0 / 1 / 2 / 3):
 ## External hardware
 
 None. The Tiny Tapeout demo board's microcontroller can drive the inputs and read the outputs directly.
+
+## Team and mentors
+
+**Team:** K G Girish Kumar Holla, Vikas Kumar T, Kartik Manoj Lad, SreeHarsha M S, Tharun Reddy P
+
+**Mentors:** Shylashree N, Geetha K S
