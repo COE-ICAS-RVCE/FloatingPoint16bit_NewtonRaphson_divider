@@ -131,7 +131,7 @@ None. The Tiny Tapeout demo board's microcontroller can drive the inputs and rea
 
 ## Team and mentors
 
-**Team:** K G Girish Kumar Holla, Vikas Kumar T, Kartik Manoj Lad, SreeHarsha M S, Tharun Reddy P
+**Team:** K G Girish Kumar Holla, Vikas Kumar T, Kartik Manoj Lad, SreeHarsha M S, Tharun Reddy P, Shreekara H
 
 **Mentors:** Shylashree N, Geetha K S
 
